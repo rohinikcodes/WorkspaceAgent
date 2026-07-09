@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkspaceAgent Admin</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>WorkspaceAgent Admin</h1>
+      <p class="subtitle">Kids account access control</p>
+    </header>
+
+    <section class="card status-card">
+      <h2>Status</h2>
+      <div id="access-state" class="badge">—</div>
+      <p class="meta">User: <span id="current-user">—</span></p>
+      <p class="meta">Updated: <span id="last-updated">—</span></p>
+    </section>
+
+    <section class="card actions-card">
+      <h2>Actions</h2>
+      <div class="actions">
+        <button id="approve-btn" type="button" class="btn approve">Approve</button>
+        <button id="block-btn" type="button" class="btn block">Block</button>
+      </div>
+      <p id="action-message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Current Application</h2>
+      <dl>
+        <dt>Application</dt>
+        <dd id="app-name">—</dd>
+        <dt>Window</dt>
+        <dd id="app-window">—</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>Current Browser Activity</h2>
+      <dl>
+        <dt>Browser</dt>
+        <dd id="browser-name">—</dd>
+        <dt>Tab</dt>
+        <dd id="browser-tab">—</dd>
+        <dt>URL</dt>
+        <dd id="browser-url">—</dd>
+      </dl>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
